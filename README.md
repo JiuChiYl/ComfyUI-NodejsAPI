@@ -1,4 +1,4 @@
-# ComfyUI-IndexTTS-2_NodejsAPI
+# ComfyUI-IndexTTS_NodejsAPI
 
 | **API** | `localhost/voice` |
 | :--- | :--- |
