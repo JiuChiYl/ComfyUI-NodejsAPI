@@ -1,0 +1,84 @@
+{
+    "prompt": {
+        "466": {
+            "inputs": {
+                "audioUI": "",
+                "audio": [
+                    "473",
+                    0
+                ]
+            },
+            "class_type": "PreviewAudio",
+            "_meta": {
+                "title": "预览音频"
+            }
+        },
+        "473": {
+            "inputs": {
+                "text": [
+                    "475",
+                    0
+                ],
+                "mode": "Auto",
+                "do_sample_mode": "on",
+                "temperature": 0.8,
+                "top_p": 0.8,
+                "top_k": 30,
+                "num_beams": 3,
+                "repetition_penalty": 10,
+                "length_penalty": 0,
+                "max_mel_tokens": 1510,
+                "max_tokens_per_sentence": 120,
+                "seed": 635036553,
+                "Happy": 0.1,
+                "Angry": 0,
+                "Sad": 0,
+                "Fear": 0,
+                "Hate": 0,
+                "Low": 0.15,
+                "Surprise": 0,
+                "Neutral": 0.45,
+                "reference_audio": [
+                    "478",
+                    0
+                ],
+                "cache_control": [
+                    "487",
+                    0
+                ]
+            },
+            "class_type": "IndexTTS2EmotionVectorNode",
+            "_meta": {
+                "title": "Index TTS 2 - Emotion Vector"
+            }
+        },
+        "475": {
+            "inputs": {
+                "value": "怎么，还不快睡，杂鱼飘博者~~"
+            },
+            "class_type": "PrimitiveStringMultiline",
+            "_meta": {
+                "title": "字符串（多行）"
+            }
+        },
+        "478": {
+            "inputs": {
+                "audio": "鸣潮-达妮娅 (1).wav",
+                "audioUI": "/api/view?filename=%E9%B8%A3%E6%BD%AE-%E8%BE%BE%E5%A6%AE%E5%A8%85%20(1).wav&type=input&subfolder=&rand=0.5394433713924446"
+            },
+            "class_type": "LoadAudio",
+            "_meta": {
+                "title": "加载音频"
+            }
+        },
+        "487": {
+            "inputs": {
+                "keep_models_cached": true
+            },
+            "class_type": "IndexTTS2CacheControlNode",
+            "_meta": {
+                "title": "Index TTS 2 - Cache Control"
+            }
+        }
+    }
+}

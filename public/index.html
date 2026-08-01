@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API DOCUMENT</title>
+    <script src="https://cdn.jsdelivr.net/npm/marked@14/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+</head>
+<style>
+    /* 表格边框样式 */
+    a{
+        text-decoration: none;
+        color: #007bff;
+    }
+    #output table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    #output th,
+    #output td {
+      border: 1px solid #ddd;
+      padding: 8px 12px;
+      text-align: left;
+    }
+    #output th {
+      background-color: #f2f2f2;
+      font-weight: bold;
+    }
+    #output tr:hover {
+      background-color: #f5f5f5;
+    }
+    #output code{
+        padding: 5px;
+        border-radius: 4px;
+        background-color: #e7e7e7;
+        font-family: 'Microsoft YaHei', '微软雅黑';
+    }
+  </style>
+<body>
+    <textarea id="md-source" style="display:none;">
+| **API** | <a id="apilink01"><span id="apiUrl"></span></a> |
+| :--- | :--- |
+| **请求方法** | `GET` |
+| **返回数据类型** | `audio/mpeg` |
+
+| 参数 | 类型 | 必填 |
+| :--- | :--- | :--- |
+| say | String | ✅ |
+  </textarea>
+
+    <div id="output"></div>
+
+    <script>
+
+        
+        
+        // 读取 textarea 中的 Markdown 文本
+        const markdown = document.getElementById('md-source').value;
+        // 解析并渲染
+        const html = marked.parse(markdown);
+        // 安全过滤后插入
+        document.getElementById('output').innerHTML = DOMPurify.sanitize(html);
+        
+        document.getElementById('apiUrl').textContent = window.location.origin + '/voice';
+        document.getElementById('apilink01').href = window.location.origin + '/voice';
+        </script>
+</body>
+
+</html>
