@@ -1,4 +1,4 @@
-const workStream = require('./conf/workStream01.json');
+const workStream = require('./prompt/workStream01.json');
 const axios = require('axios');
 
 const host = 'http://localhost:8188';
