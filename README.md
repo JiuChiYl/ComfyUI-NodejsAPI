@@ -1,10 +1,10 @@
 # ComfyUI-NodejsAPI
 
-| **API** | localhost/voice |
+| **API** | `localhost/voice` |
 | :--- | :--- |
-| method | `GET` |
-| return | `audio/mpeg` |
+| **method** | `GET` |
+| **return** | `audio/mpeg` |
 
 | **params** | **type** | **required** |
 | :--- | :--- | :--- |
-| say | String | ✅ |
+| `say` | String | ✅ |
